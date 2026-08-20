@@ -34,7 +34,7 @@ I like taking a problem from the network stack up to the API and seeing it throu
 ### 🔬 Current Research
 
 **Wildfire Detection & Air Pollution Modeling — AI × Remote Sensing** 🔥🛰️
-Independent research project structuring the wildfire problem space as a causal pipeline — **pre-fire risk → active fire detection → smoke/pollution dispersion → downstream health impact** — with a core focus on **source-to-concentration smoke & air-pollutant modeling**.
+Research project structuring the wildfire problem space as a causal pipeline — **pre-fire risk → active fire detection → smoke/pollution dispersion → downstream health impact** — with a core focus on **source-to-concentration smoke & air-pollutant modeling**.
 
 
 ---
